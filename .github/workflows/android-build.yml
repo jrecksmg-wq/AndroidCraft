@@ -1,6 +1,7 @@
 name: Android Build
 
 # Build the APK on every commit that touches the app or its build configuration.
+# Manual rebuild trigger: harmless workflow documentation update.
 on:
   push:
     branches: ["**"]
